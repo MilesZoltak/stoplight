@@ -1,0 +1,70 @@
+.stoplight-container {
+  background-color: #2a2a2a;
+  border-radius: 20px;
+  padding: 30px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.light-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.light {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.light-label {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  z-index: 1;
+}
+
+.light.red.off {
+  background-color: #A0522D;
+  opacity: 0.4;
+}
+
+.light.red.on {
+  background-color: #FF4444;
+  box-shadow: 0 0 20px rgba(255, 68, 68, 0.6);
+}
+
+.light.yellow.off {
+  background-color: #B8860B;
+  opacity: 0.4;
+}
+
+.light.yellow.on {
+  background-color: #FFD700;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+}
+
+.light.green.off {
+  background-color: #2F4F2F;
+  opacity: 0.4;
+}
+
+.light.green.on {
+  background-color: #3CB371;
+  box-shadow: 0 0 20px rgba(60, 179, 113, 0.6);
+}
+
+.status-indicator {
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+}
+
